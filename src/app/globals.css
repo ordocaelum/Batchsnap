@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+@theme {
+  --color-safety: #facc15;
+  --color-safety-dark: #eab308;
+  --color-ink: #0c0f14;
+  --color-ink-soft: #1a1f29;
+  --color-concrete: #f4f4f2;
+}
+
+html {
+  -webkit-tap-highlight-color: transparent;
+}
+
+body {
+  background-color: var(--color-concrete);
+  color: var(--color-ink);
+  font-feature-settings: "tnum";
+}
